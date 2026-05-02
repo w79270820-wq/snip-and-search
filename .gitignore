@@ -1,0 +1,15 @@
+# Windows
+Thumbs.db
+Desktop.ini
+
+# PowerShell / local output
+*.log
+*.tmp
+*.bak
+
+# VS Code
+.vscode/
+
+# Local packaging
+dist/
+
